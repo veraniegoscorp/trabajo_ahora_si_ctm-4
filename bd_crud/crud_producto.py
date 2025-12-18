@@ -1,4 +1,3 @@
-
 import oracledb
 from .conexion_oracle import obtener_conexion
 
